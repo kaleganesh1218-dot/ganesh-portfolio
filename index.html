@@ -3,95 +3,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ganesh Kale | Cybersecurity</title>
+    <meta name="description" content="Ganesh Kale - Cybersecurity Student, VAPT and Web Application Security Learner.">
+    <title>Ganesh Kale | Cybersecurity Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <nav>
-        <h2 class="logo">GK<span>.</span></h2>
-        <div class="nav-links">
+    <nav class="navbar">
+        <a href="#home" class="logo">GK<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <div class="nav-links" id="navLinks">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#tools">Tools</a>
+            <a href="#projects">Projects</a>
             <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
         </div>
     </nav>
 </header>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <p class="tag">WELCOME TO MY DIGITAL SPACE</p>
-        <h1>Hi, I'm <span>Ganesh Kale</span></h1>
-        <h2>Cybersecurity Enthusiast</h2>
-        <p>Exploring Ethical Hacking, VAPT and Web Application Security.
-        Passionate about learning, researching and understanding cybersecurity.</p>
-        <a href="#about" class="btn">Explore More ↗️</a>
-    </div>
-    <div class="hero-circle">GK</div>
-</section>
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">CYBERSECURITY STUDENT | SECURITY ENTHUSIAST</p>
 
-<section id="about">
-    <p class="tag">GET TO KNOW ME</p>
-    <h2>About <span>Me</span></h2>
-    <p class="description">
-        I'm a Computer Science student specializing in Blockchain
-        Technology and Cyber Security. I am passionate about ethical
-        hacking, vulnerability assessment and information security.
-        My goal is to continuously improve my technical knowledge
-        through practical learning.
-    </p>
-</section>
+            <h1>Hi, I'm <span>Ganesh Kale</span></h1>
 
-<section id="skills">
-    <p class="tag">WHAT I LEARN</p>
-    <h2>Technical <span>Skills</span></h2>
-    <div class="cards">
-        <div>Ethical Hacking</div>
-        <div>Vulnerability Assessment</div>
-        <div>Web Application Security</div>
-        <div>Network Security</div>
-        <div>Linux</div>
-        <div>Penetration Testing</div>
-    </div>
-</section>
+            <h2>Cybersecurity Student</h2>
 
-<section id="tools">
-    <p class="tag">MY TECH STACK</p>
-    <h2>Tools & <span>Technologies</span></h2>
-    <div class="cards">
-        <div>Burp Suite</div>
-        <div>Nmap</div>
-        <div>Nessus</div>
-        <div>Qualys</div>
-        <div>Wireshark</div>
-        <div>Metasploit</div>
-    </div>
-</section>
+            <p>
+                Passionate about Ethical Hacking, VAPT, Web Application
+                Security and exploring the world of cybersecurity.
+                I enjoy learning, building projects and solving security challenges.
+            </p>
 
-<section id="certifications">
-    <p class="tag">MY ACHIEVEMENTS</p>
-    <h2><span>Certifications</span></h2>
-    <div class="cards">
-        <div>Cisco Networking Academy - Ethical Hacker</div>
-        <div>TryHackMe - Pre Security</div>
-        <div>Track Security Learning Path</div>
-    </div>
-</section>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
 
-<section id="contact">
-    <p class="tag">GET IN TOUCH</p>
-    <h2>Let's <span>Connect</span></h2>
-    <p class="description">Let's connect and share knowledge about cybersecurity.</p>
-    <a href="https://github.com/" class="btn">GitHub ↗️</a>
-    <a href="https://linkedin.com/" class="btn">LinkedIn ↗️</a>
-</section>
+        <div class="hero-visual">
+            <div class="hero-circle">
+                <span>GK</span>
+            </div>
+            <p class="terminal-text">root@ganesh:~# whoami</p>
+            <p class="terminal-result">Cybersecurity Learner</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-label">INTRODUCTION</div>
+        <h2>About <span>Me</span></h2>
+
+        <p class="description">
+            I am a Computer Science Engineering student specializing in
+            Blockchain Technology and Cyber Security. I am developing my
+            skills in Ethical Hacking, Vulnerability Assessment and
+            Penetration Testing (VAPT), Web Application Security and API
+            Security.
+
+            My goal is to become a skilled cybersecurity professional
+            through continuous learning, practical labs and real-world
+            security projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <div class="section-label">WHAT I LEARN</div>
+        <h2>My <span>Skills</span></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Ethical Hacking</h3>
+                <p>Learning security testing methodologies and fundamentals.</p>
+            </div>
+
+            <div class="card">
+                <h3>VAPT</h3>
+                <p>Vulnerability assessment and penetration testing concepts.</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Security</h3>
+                <p>Learning OWASP Top 10 and web application testing.</p>
+            </div>
+
+            <div class="card">
+                <h3>API Security</h3>
+                <p>Exploring API testing and common security weaknesses.</p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>Understanding networking concepts, protocols and services.</p>
+            </div>
+
+            <div class="card">
+                <h3>Linux</h3>
+                <p>Working with Linux commands and security environments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools">
+        <div class="section-label">MY WORKSPACE</div>
+        <h2>Tools & <span>Technologies</span></h2>
+
+        <div class="tools-grid">
+            <span>Nmap</span>
+            <span>Burp Suite</span>
+            <span>Wireshark</span>
+            <span>Nessus</span>
+            <span>Qualys</span>
+            <span>Metasploit</span>
+            <span>Kali Linux</span>
+            <span>Postman</span>
+            <span>Git & GitHub</span>
+            <span>OWASP ZAP</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-label">WHAT I'VE BUILT</div>
+        <h2>My <span>Projects</span></h2>
+
+        <div class="project-card">
+            <div class="project-info">
+                <p class="project-tag">CYBERSECURITY PROJECT</p>
+                <h3>SecureScan</h3>
+
+                <p>
+                    A Python-based security assessment project designed
+                    to perform basic network scanning and identify
+                    potential security issues using Nmap.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Nmap</span>
+                    <span>Kali Linux</span>
+                </div>
+
+                <a href="https://github.com/kaleganesh1218-dot/Securscan"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn">View on GitHub ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="section-label">LEARNING JOURNEY</div>
+        <h2>Certifications & <span>Training</span></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Cisco Networking Academy</h3>
+                <p>Ethical Hacker</p>
+            </div>
+
+            <div class="card">
+                <h3>TryHackMe</h3>
+                <p>Pre Security Learning Path</p>
+            </div>
+
+            <div class="card">
+                <h3>Track Security</h3>
+                <p>Security Learning Path</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-label">GET IN TOUCH</div>
+        <h2>Contact <span>Me</span></h2>
+
+        <p class="description">
+            Interested in cybersecurity, collaboration or internship
+            opportunities? Feel free to connect with me.
+        </p>
+
+        <div class="contact-details">
+            <a href="mailto:kaleganesh1218@gmail.com">
+                Email: kaleganesh1218@gmail.com
+            </a>
+
+            <a href="tel:+917499673834">
+                Phone: +91 7499673834
+            </a>
+        </div>
+
+        <div class="contact-buttons">
+            <a href="https://github.com/kaleganesh1218-dot"
+               target="_blank" rel="noopener noreferrer" class="btn">
+                GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/ganesh-kale-27a381376/"
+               target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                LinkedIn ↗
+            </a>
+        </div>
+    </section>
+</main>
 
 <footer>
-    <p>© 2026 Ganesh Kale | Built with passion for Cybersecurity.</p>
+    <p>© 2026 Ganesh Kale | Cybersecurity Portfolio</p>
+    <p>Learning. Building. Securing.</p>
 </footer>
 
 <script src="script.js"></script>
